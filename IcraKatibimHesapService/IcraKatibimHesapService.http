@@ -1,0 +1,6 @@
+@IcraKatibimHesapService_HostAddress = http://localhost:5078
+
+GET {{IcraKatibimHesapService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
